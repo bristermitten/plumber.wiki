@@ -20,4 +20,6 @@ It's a thing of beauty.
 
 
 ### Get Started
-We welcome and encourage Pull Requests and issues to be made. Even just using the framework at this stage would infinitely help Plumber's development. To get it, simply follow the instructions on [JitPack](https://jitpack.io/#knightzmc/plumber)
+We welcome and encourage Pull Requests and issues to be made. Even just using the framework at this stage would infinitely help Plumber's development. To get it, simply follow the dependency on [JitPack](https://jitpack.io/#knightzmc/plumber)
+
+From here, it's a simple change from extending `JavaPlugin` to `PlumberPlugin` in your main class. Then just call `loadPlumber()` in your `onEnable()` method and you're good to go!
