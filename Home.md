@@ -24,4 +24,4 @@ We welcome and encourage Pull Requests and issues to be made. Even just using th
 
 From here, it's a simple change from extending `JavaPlugin` to `PlumberPlugin` in your main class. Then just call `loadPlumber()` in your `onEnable()` method and you're good to go!
 
-As the wiki is limited at the moment, we recommend looking at the [Demo Plumber Plugin](https://github.com/knightzmc/Plumber/tree/master/me/bristermitten/demoplumberapp) and the [JavaDocs](https://knightzmc.github.io/plumber)
+As the wiki is limited at the moment, we recommend looking at the [Demo Plumber Plugin](https://github.com/knightzmc/plumber/tree/master/src/main/java/me/bristermitten/demoplumberapp and the [JavaDocs](https://knightzmc.github.io/plumber)
